@@ -1,0 +1,389 @@
+/* Google Font */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f4f7fc;
+  color: #333;
+}
+
+/* Navbar */
+
+.navbar {
+  background: linear-gradient(90deg, #0d6efd, #3b82f6);
+  padding: 15px 0;
+}
+
+.navbar-brand {
+  font-size: 24px;
+  font-weight: 700;
+  color: white !important;
+}
+
+.navbar-brand img {
+  margin-right: 10px;
+}
+
+/* Stats Card */
+
+.stats-card {
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  margin: 30px auto;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.stats-card h2 {
+  color: #0d6efd;
+  font-size: 38px;
+  font-weight: 700;
+}
+
+.stats-card p {
+  margin: 0;
+  color: #666;
+  font-size: 16px;
+}
+
+/* Search & Filter */
+
+.search-box,
+.filter-box {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  margin-top: 20px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.06);
+}
+
+.form-control,
+.form-select {
+  border-radius: 10px;
+  padding: 12px;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 8px rgba(13, 110, 253, 0.25);
+}
+
+/* Employee Form */
+
+.card {
+  border: none;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.card-body {
+  padding: 30px;
+}
+
+.card h3 {
+  font-weight: 700;
+}
+
+.btn-primary {
+  border-radius: 10px;
+  padding: 10px 20px;
+}
+
+.btn-success {
+  border-radius: 10px;
+  padding: 10px 20px;
+}
+
+.btn-danger {
+  border-radius: 10px;
+  padding: 10px 20px;
+}
+/* ===========================
+   Employee Cards
+=========================== */
+
+.employee-card {
+  border: none;
+  border-radius: 18px;
+  overflow: hidden;
+  background: #ffffff;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: all 0.35s ease;
+  height: 100%;
+}
+
+.employee-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 35px rgba(0, 0, 0, 0.15);
+}
+
+.employee-image {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  display: block;
+  margin: 20px auto 15px;
+  object-fit: cover;
+  border: 4px solid #0d6efd;
+}
+
+.employee-name {
+  text-align: center;
+  font-size: 22px;
+  font-weight: 700;
+  color: #0d6efd;
+}
+
+.employee-position {
+  text-align: center;
+  color: #6c757d;
+  font-size: 15px;
+  margin-bottom: 20px;
+}
+
+.employee-info {
+  margin-top: 15px;
+}
+
+.employee-info p {
+  margin-bottom: 10px;
+  font-size: 15px;
+  color: #444;
+}
+
+.employee-info strong {
+  color: #000;
+}
+
+.salary-badge {
+  display: inline-block;
+  background: #198754;
+  color: white;
+  padding: 6px 14px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* ===========================
+   Buttons
+=========================== */
+
+.card-buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.card-buttons .btn {
+  flex: 1;
+  border-radius: 10px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.card-buttons .btn-primary:hover {
+  transform: scale(1.05);
+}
+
+.card-buttons .btn-danger:hover {
+  transform: scale(1.05);
+}
+
+/* ===========================
+   Form Animation
+=========================== */
+
+.card {
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===========================
+   Employee List
+=========================== */
+
+.row {
+  row-gap: 25px;
+}
+
+.alert-warning {
+  border-radius: 12px;
+  font-weight: 600;
+}
+/* ===========================
+   Responsive Design
+=========================== */
+
+@media (max-width: 992px) {
+
+  .stats-card,
+  .search-box,
+  .filter-box,
+  .card {
+    margin-bottom: 20px;
+  }
+
+  .employee-card {
+    margin-bottom: 20px;
+  }
+
+  .employee-name {
+    font-size: 20px;
+  }
+
+  .employee-position {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 768px) {
+
+  .navbar-brand {
+    font-size: 20px;
+    text-align: center;
+    width: 100%;
+  }
+
+  .stats-card {
+    padding: 20px;
+  }
+
+  .stats-card h2 {
+    font-size: 30px;
+  }
+
+  .employee-image {
+    width: 75px;
+    height: 75px;
+  }
+
+  .employee-name {
+    font-size: 18px;
+  }
+
+  .employee-info p {
+    font-size: 14px;
+  }
+
+  .card-buttons {
+    flex-direction: column;
+  }
+
+  .btn {
+    width: 100%;
+  }
+
+  .form-control,
+  .form-select {
+    margin-bottom: 10px;
+  }
+}
+
+@media (max-width: 576px) {
+
+  body {
+    font-size: 14px;
+  }
+
+  .container {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+
+  .stats-card h2 {
+    font-size: 26px;
+  }
+
+  .navbar-brand {
+    font-size: 18px;
+  }
+
+  .employee-card {
+    border-radius: 15px;
+  }
+
+  .card-body {
+    padding: 20px;
+  }
+
+  .employee-image {
+    width: 70px;
+    height: 70px;
+  }
+
+  .employee-name {
+    font-size: 17px;
+  }
+
+  .salary-badge {
+    font-size: 12px;
+    padding: 5px 12px;
+  }
+}
+
+/* ===========================
+   Smooth Effects
+=========================== */
+
+button,
+input,
+select,
+.card,
+.employee-card {
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+input:focus,
+select:focus {
+  transform: scale(1.01);
+}
+
+/* ===========================
+   Scrollbar
+=========================== */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #0d6efd;
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+/* ===========================
+   Footer Space
+=========================== */
+
+body {
+  padding-bottom: 40px;
+}
